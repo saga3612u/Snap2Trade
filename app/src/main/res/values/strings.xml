@@ -1,0 +1,30 @@
+<resources>
+    <string name="app_name">Snap2Trade</string>
+    <string name="onboarding_title_1">Smart Stock \nInsights</string>
+    <string name="onboarding_desc_1">Get AI-powered stock analysis and real-time market trends to make smarter investment decisions quickly and confidently.</string>
+    <string name="onboarding_title_2">Seamless Trading \nExperience</string>
+    <string name="onboarding_desc_2">Buy and sell stocks effortlessly with a clean, intuitive interface designed for both beginners and experienced traders.</string>
+    <string name="onboarding_title_3">Comprehensive \nTrading Tools</string>
+    <string name="onboarding_desc_3">Access powerful tools like portfolio tracking, advanced charts, and custom alerts—all in one place to stay on top of your trades.</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+    <string name="get_started">Get Started</string>
+    <string name="skip">Skip</string>
+
+    <!-- Dashboard Strings -->
+    <string name="welcome_back">Welcome Back,</string>
+    <string name="user_name">Sean Smith</string>
+    <string name="total_portfolio">Total Portfolio</string>
+    <string name="balance_val">$150,00,000</string>
+    <string name="profit_val">$23,000 (+23%) today</string>
+    <string name="withdraw">Withdraw</string>
+    <string name="deposit">+ Deposit</string>
+    <string name="watchlist">Watchlist</string>
+    <string name="view_all">View All</string>
+    <string name="ai_suggestion">AI suggests BTC swing trade today - View Details</string>
+    <string name="upload_chart">Upload Chart</string>
+    <string name="explore_stocks">Explore Stocks</string>
+    <string name="learn_how_to_invest">Learn How To Invest</string>
+    <!-- TODO: Remove or change this placeholder text -->
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+</resources>

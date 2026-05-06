@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/dashboard_nav_graph"
+    app:startDestination="@id/navigation_home">
+
+    <fragment
+        android:id="@+id/navigation_home"
+        android:name="com.example.snap2trade.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_navigation_home_to_notification_screen"
+            app:destination="@id/notification_screen" />
+        <action
+            android:id="@+id/action_navigation_home_to_aiAnalysisOptionsFragment"
+            app:destination="@id/aiAnalysisOptionsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_explore"
+        android:name="com.example.snap2trade.ExploreFragment"
+        android:label="Explore"
+        tools:layout="@layout/fragment_explore" />
+
+    <fragment
+        android:id="@+id/navigation_portfolio"
+        android:name="com.example.snap2trade.PortfolioFragment"
+        android:label="Portfolio"
+        tools:layout="@layout/fragment_portfolio">
+        <action
+            android:id="@+id/action_navigation_portfolio_to_portfolioAnalysisFragment"
+            app:destination="@id/portfolioAnalysisFragment" />
+        <action
+            android:id="@+id/action_navigation_portfolio_to_stockDetailsFragment"
+            app:destination="@id/stockDetailsFragment" />
+        <action
+            android:id="@+id/action_navigation_portfolio_to_aiRecommendationFragment"
+            app:destination="@id/aiRecommendationFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/navigation_watchlist"
+        android:name="com.example.snap2trade.WatchlistFragment"
+        android:label="Watchlist"
+        tools:layout="@layout/fragment_watchlist" />
+
+    <fragment
+        android:id="@+id/navigation_account"
+        android:name="com.example.snap2trade.AccountFragment"
+        android:label="Account"
+        tools:layout="@layout/fragment_account" />
+
+    <fragment
+        android:id="@+id/notification_screen"
+        android:name="com.example.snap2trade.Notification_screen"
+        android:label="Notifications"
+        tools:layout="@layout/fragment_notification_screen" />
+
+    <fragment
+        android:id="@+id/portfolioAnalysisFragment"
+        android:name="com.example.snap2trade.PortfolioAnalysisFragment"
+        android:label="View Analysis"
+        tools:layout="@layout/fragment_portfolio_analysis" />
+
+    <fragment
+        android:id="@+id/stockDetailsFragment"
+        android:name="com.example.snap2trade.StockDetailsFragment"
+        android:label="Stock Details"
+        tools:layout="@layout/fragment_stock_details">
+        <argument
+            android:name="holding"
+            app:argType="com.example.snap2trade.Holding" />
+        <action
+            android:id="@+id/action_stockDetailsFragment_to_transactionsFragment"
+            app:destination="@id/transactionsFragment" />
+        <action
+            android:id="@+id/action_stockDetailsFragment_to_buyFragment"
+            app:destination="@id/buyFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/transactionsFragment"
+        android:name="com.example.snap2trade.TransactionsFragment"
+        android:label="Transactions"
+        tools:layout="@layout/fragment_transactions" />
+
+    <fragment
+        android:id="@+id/aiRecommendationFragment"
+        android:name="com.example.snap2trade.AiRecommendationFragment"
+        android:label="AI Recommendation"
+        tools:layout="@layout/fragment_ai_recommendation">
+        <action
+            android:id="@+id/action_aiRecommendationFragment_to_stockDetailsFragment"
+            app:destination="@id/stockDetailsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/buyFragment"
+        android:name="com.example.snap2trade.BuyFragment"
+        android:label="Buy"
+        tools:layout="@layout/fragment_buy">
+        <argument
+            android:name="holding"
+            app:argType="com.example.snap2trade.Holding" />
+        <action
+            android:id="@+id/action_buyFragment_to_reviewOrderFragment"
+            app:destination="@id/reviewOrderFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/reviewOrderFragment"
+        android:name="com.example.snap2trade.ReviewOrderFragment"
+        android:label="Review Order"
+        tools:layout="@layout/fragment_review_order">
+        <argument
+            android:name="holding"
+            app:argType="com.example.snap2trade.Holding" />
+        <action
+            android:id="@+id/action_reviewOrderFragment_to_orderConfirmedFragment"
+            app:destination="@id/orderConfirmedFragment"
+            app:popUpTo="@id/navigation_portfolio" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/orderConfirmedFragment"
+        android:name="com.example.snap2trade.OrderConfirmedFragment"
+        android:label="Order Confirmed"
+        tools:layout="@layout/fragment_order_confirmed" />
+
+    <fragment
+        android:id="@+id/aiAnalysisOptionsFragment"
+        android:name="com.example.snap2trade.AiAnalysisOptionsFragment"
+        android:label="AI Analysis"
+        tools:layout="@layout/fragment_ai_analysis_options">
+        <action
+            android:id="@+id/action_aiAnalysisOptionsFragment_to_aiAnalysisPreviewFragment"
+            app:destination="@id/aiAnalysisPreviewFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/aiAnalysisPreviewFragment"
+        android:name="com.example.snap2trade.AiAnalysisPreviewFragment"
+        android:label="AI Analysis Preview"
+        tools:layout="@layout/fragment_ai_analysis_preview" />
+
+</navigation>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="dashboard_bg">#E0F2F2</color>
+    <color name="teal_start">#2A9D8F</color>
+    <color name="gold_end">#E9C46A</color>
+    <color name="text_secondary">#757575</color>
+    <color name="green_positive">#4CAF50</color>
+    <color name="red_negative">#F44336</color>
+    <color name="card_stroke">#F0F0F0</color>
+</resources>

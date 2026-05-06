@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/navigation_home"
+        android:icon="@drawable/ic_nav_home"
+        android:title="Home" />
+    <item
+        android:id="@+id/navigation_explore"
+        android:icon="@drawable/search"
+        android:title="Explore" />
+    <item
+        android:id="@+id/navigation_portfolio"
+        android:icon="@drawable/graph"
+        android:title="Portfolio" />
+    <item
+        android:id="@+id/navigation_watchlist"
+        android:icon="@drawable/eye"
+        android:title="Watchlist" />
+    <item
+        android:id="@+id/navigation_account"
+        android:icon="@drawable/user"
+        android:title="Account" />
+</menu>
